@@ -1,6 +1,10 @@
 # SleepyTimer
 
-SleepyTimer es un temporizador de apagado para Windows 11, escrito en Rust. El Programador de tareas de Windows ejecuta el apagado a la hora indicada aunque cierres la ventana, siempre que tu sesión siga iniciada y el equipo esté activo.
+## Para qué sirve
+
+SleepyTimer te permite elegir cuánto tiempo quieres que tu PC con Windows 11 siga encendida. Por ejemplo, puedes programar el apagado dentro de una hora antes de irte a dormir o dejar el equipo encendido un rato más mientras termina una descarga. El contador te muestra cuánto falta y puedes cancelar el apagado si cambias de idea.
+
+La aplicación está escrita en Rust y usa el Programador de tareas de Windows. El temporizador sigue funcionando aunque cierres la ventana, siempre que tu sesión siga iniciada y el equipo esté activo.
 
 ## Descargar y usar
 
